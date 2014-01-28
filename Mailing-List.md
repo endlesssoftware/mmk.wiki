@@ -1,0 +1,3 @@
+There are currently two mailing lists for tracking the MMK project.  This first, MMK-List@endlesssoftware.com.au, is a mailing list for general support requests, suggestions, etc.  It is maintained and moderated by Endless Software Solutions.  To join  this list, send the keyword ```SUBSCRIBE``` to MMK-List-Request@endlesssoftware.com.au.
+
+The second, MMK-Commit@endlesssoftware.com.au, is a read-only mailing list consisting of all project commit messages.  This is intended for developers and those interested in tracking the bleeding edge of the master branch.  This too can be joined by sending the keyword ```SUBSCRIBE``` to MMK-Commit-Request@endlesssoftware.com.au.

@@ -1,4 +1,4 @@
-#The MMK Make Utility
+## The MMK Make Utility
 
 MMK is a "make" utility for VMS systems.  It is used for building software
 systems based on a "description file" (or "makefile") you create that lists
